@@ -1,0 +1,482 @@
+html, body {
+    overflow-x: hidden;
+}
+
+.header {
+    margin-top: 7rem;
+    text-align: center;
+}
+
+.header h1 {
+    color: #ff0000;
+    font-weight: 800;
+    margin-top: 1rem;
+    text-decoration: overline 3px solid #1b1b1b;
+}
+
+.header img {
+    border-radius: 100%;
+    width: 150px;
+}
+
+.header h2 {
+    font-weight: 700;
+}
+
+.header p {
+    color: #1b1b1b;
+    width: 500px;
+    margin-top: 1.5rem;
+    font-size: 18px;
+    margin: 0 auto;
+}
+
+.form-container {
+    margin-top: 2rem;
+    margin-bottom: 3rem;
+}
+
+.form-container p {
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.form-container span {
+    opacity: 0.4;
+    margin-left: 5px;
+}
+
+@media (min-width: 701px) {
+    .name {
+        display: flex;
+        justify-content: center;
+    }
+    
+    .name input {
+        border: 2px solid #1b1b1b;
+        height: 42px;
+        width: 300px;
+        border-radius: 4px;
+        font-size: 18px;
+    }
+
+    .firstName {
+        margin-right: 2rem;
+    }
+
+    .moveDate {
+        display: flex;
+        justify-content: center;
+        margin-top: 1.5rem;
+    }
+    
+    .moveDate input {
+        border: 2px solid #1b1b1b;
+        height: 42px;
+        width: 300px;
+        border-radius: 4px;
+        font-size: 18px;
+    }
+
+    .moveFrom {
+        margin-right: 2rem;
+    }
+
+    .service input, .email input, .number input, .moveDates input, .contactMethod input {
+        display: block;
+        margin: 0 auto;
+        font-size: 18px;
+        border: 2px solid #1b1b1b;
+        width: 628px;
+        height: 42px;
+        border-radius: 4px;
+    }
+
+    .contactMethod p {
+        display: flex;
+        justify-content: center;
+        margin-right: 325px;
+        margin-top: 1.5rem;
+    }
+
+    .moveDates p {
+        display: flex;
+        justify-content: center;
+        margin-right: 436px;
+        margin-top: 1.5rem;
+    }
+
+    .email p {
+        display: flex;
+        justify-content: center;
+        margin-right: 505px;
+    }
+
+    .number p {
+        display: flex;
+        justify-content: center;
+        margin-right: 428px;
+        margin-top: 1.5rem;
+    }
+
+    .service p {
+        display: flex;
+        justify-content: center;
+        margin-right: 490px;
+    }
+
+    .message {
+        margin-top: 1.5rem;
+    }
+    
+    .message textarea {
+        display: block;
+        margin: 0 auto;
+        border: 2px solid #1b1b1b;
+        width: 628px;
+        height: 42px;
+        border-radius: 4px;
+        font-size: 18px;
+        font-family: var(--ff1);
+    }
+
+    .message p {
+        display: flex;
+        justify-content: center;
+        margin-right: 480px;
+    }
+
+    .submit-btn {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-top: 1rem;
+    }
+    
+    .submit-btn input {
+        padding: 20px;
+        width: 130px;
+        background-color: #1b1b1b;
+        color: #fff;
+        font-size: 18px;
+        border: none;
+        border-radius: 10px;
+        margin-right: 2rem;
+    }
+
+    .submit-btn p {
+        width: 300px;
+    }
+}
+
+@media (max-width: 700px) {
+    .name {
+        display: block;
+        text-align: center;
+    }
+
+    .name input {
+        display: flex;
+        border: 2px solid #1b1b1b;
+        height: 42px;
+        width: 450px;
+        border-radius: 4px;
+        font-size: 18px;
+        margin: 0 auto;
+    }
+
+    .firstName {
+        margin-right: 0rem;
+    }
+
+    .firstName p {
+        margin-left: -280px;
+    }
+
+    .lastName p {
+        margin-left: -280px;
+        margin-top: 1.5rem;
+    }
+
+    .moveDate {
+        display: block;
+        text-align: center;
+    }
+
+    .moveDate p {
+        margin-top: 1.5rem;
+    }
+    
+    .moveDate input {
+        display: flex;
+        border: 2px solid #1b1b1b;
+        height: 42px;
+        width: 450px;
+        border-radius: 4px;
+        font-size: 18px;
+        margin: 0 auto;
+    }
+
+    .moveFrom {
+        margin-right: 0rem;
+    }
+
+    .moveFrom p {
+        margin-left: -266px;
+        margin-top: 1.5rem;
+    }
+
+    .moveTo p {
+        margin-left: -287px;
+        margin-top: 1.5rem;
+    }
+
+    .service input, .email input, .number input, .moveDates input, .contactMethod input {
+        display: block;
+        margin: 0 auto;
+        font-size: 18px;
+        border: 2px solid #1b1b1b;
+        width: 450px;
+        height: 42px;
+        border-radius: 4px;
+    }
+
+    .contactMethod p {
+        display: flex;
+        justify-content: center;
+        margin-right: 146px;
+        margin-top: 1.5rem;
+    }
+
+    .number p {
+        text-align: center;
+        margin-left: -247px;
+        margin-top: 1.5rem;
+    }
+
+    .moveDates p {
+        text-align: center;
+        margin-left: -253px;
+        margin-top: 1.5rem;
+    }
+
+    .email p {
+        text-align: center;
+        margin-left: -320px;
+    }
+
+    .service p {
+        text-align: center;
+        margin-left: -310px;
+    }
+
+    .message p {
+        text-align: center;
+        margin-top: 1.5rem;
+        margin-left: -298px;
+    }
+    
+    .message textarea {
+        display: block;
+        margin: 0 auto;
+        border: 2px solid #1b1b1b;
+        width: 450px;
+        height: 42px;
+        border-radius: 4px;
+        font-size: 18px;
+        font-family: var(--ff1);
+    }
+
+    .submit-btn {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-top: 1rem;
+    }
+    
+    .submit-btn input {
+        padding: 20px;
+        width: 130px;
+        background-color: #1b1b1b;
+        color: #fff;
+        font-size: 18px;
+        border: none;
+        border-radius: 10px;
+        margin-right: 2rem;
+    }
+
+    .submit-btn p {
+        width: 300px;
+    }
+}
+
+@media (max-width: 520px) {
+    .name {
+        display: block;
+        text-align: center;
+    }
+
+    .name input {
+        display: flex;
+        border: 2px solid #1b1b1b;
+        height: 42px;
+        width: 350px;
+        border-radius: 4px;
+        font-size: 18px;
+        margin: 0 auto;
+    }
+
+    .firstName {
+        margin-right: 0rem;
+    }
+
+    .firstName p {
+        display: flex;
+        justify-content: start;
+        margin-left: 2.7rem;
+        font-size: 16px;
+    }
+
+    .lastName p {
+        display: flex;
+        justify-content: start;
+        margin-left: 2.7rem;
+        font-size: 16px;
+    }
+
+    .moveDate {
+        display: block;
+        text-align: center;
+    }
+    
+    .moveDate input {
+        display: flex;
+        border: 2px solid #1b1b1b;
+        height: 42px;
+        width: 350px;
+        border-radius: 4px;
+        font-size: 18px;
+        margin: 0 auto;
+    }
+
+    .moveFrom {
+        margin-right: 0rem;
+    }
+
+    .moveFrom p {
+        display: flex;
+        justify-content: start;
+        margin-left: 2.7rem;
+    }
+
+    .moveTo p {
+        display: flex;
+        justify-content: start;
+        margin-left: 2.7rem;
+    }
+
+    .service input, .email input, .number input, .moveDates input, .contactMethod input {
+        display: block;
+        margin: 0 auto;
+        font-size: 18px;
+        border: 2px solid #1b1b1b;
+        width: 350px;
+        height: 42px;
+        border-radius: 4px;
+    }
+
+    .contactMethod p {
+        display: flex;
+        justify-content: start;
+        margin-left: 2.7rem;
+        width: 400px;
+    }
+
+    .number p {
+        display: flex;
+        justify-content: start;
+        margin-left: 2.7rem;
+    }
+
+    .moveDates p {
+        display: flex;
+        justify-content: start;
+        margin-left: 2.7rem;
+    }
+
+    .email p {
+        display: flex;
+        justify-content: start;
+        margin-left: 2.7rem;
+    }
+
+    .service p {
+        display: flex;
+        justify-content: start;
+        margin-left: 2.7rem;
+    }
+
+    .message p {
+        display: flex;
+        justify-content: start;
+        margin-left: 2.7rem;
+    }
+    
+    .message textarea {
+        display: block;
+        margin: 0 auto;
+        border: 2px solid #1b1b1b;
+        width: 350px;
+        height: 42px;
+        border-radius: 4px;
+        margin-bottom: 1rem;
+        font-size: 18px;
+        font-family: var(--ff1);
+    }
+
+    .submit-btn {
+        display: block;
+        text-align: center;
+    }
+    
+    .submit-btn input {
+        padding: 20px;
+        width: 130px;
+        background-color: #1b1b1b;
+        color: #fff;
+        font-size: 18px;
+        border: none;
+        border-radius: 10px;
+    }
+
+    .submit-btn p {
+        width: 350px;
+        margin: 0 auto;
+        margin-top: 1rem;
+
+    }
+
+    .header p {
+        width: 320px;
+    }
+
+    .header h1 {
+        text-decoration: none;
+    }
+}
+
+.info-container {
+    margin: 0 auto;
+}
+
+.service, .email {
+    margin-top: 1.5rem;
+}
+
+.submit-btn input:hover {
+    background-color: rgba(27, 27, 27, .7);
+}
+
+.header p {
+    font-weight: 600;
+}

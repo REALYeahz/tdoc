@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="contact.css">
+    <link rel="stylesheet" href="main.css">
+    <link rel="icon" href="pics/logo.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+      rel="stylesheet"
+    />
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <title>Contact | Two Dudes, One Couch Inc</title>
+  </head>
+  <body>
+    <header>
+      <div class="navbar">
+        <div class="title">
+          <a href="index.html">TWO DUDES, ONE COUCH INC</a>
+        </div>
+        <ul class="links">
+          <li><a href="index.html">HOME</a></li>
+          <li><a href="index.html#service-sect">SERVICES</a></li>
+          <li><a href="index.html#why-us-link">WHY US</a></li>
+          <li><a href="about.html">ABOUT</a></li>
+          <li><a href="contact.html">CONTACT</a></li>
+        </ul>
+        <a href="contact.html" class="action_btn">GET A QUOTE</a>
+        <div class="toggle_btn"><i class="fa-solid fa-bars"></i></div>
+      </div>
+
+      <div class="dropdown_menu">
+        <li><a href="index.html">HOME</a></li>
+        <li><a href="index.html#service-sect">SERVICES</a></li>
+        <li><a href="index.html#why-us-link">WHY US</a></li>
+        <li><a href="about.html">ABOUT</a></li>
+        <li><a href="contact.html">CONTACT</a></li>
+        <li><a href="contact.html" id="quote-btn1" class="action_btn">GET A QUOTE</a></li>
+        <li><a href="tel:2269343414">226-934-3414</a></li>
+      </div>
+    </header>
+
+      <main>
+        <div class="header">
+          <img src="pics/logo.png" alt="">
+          <h1>TWO DUDES, ONE COUCH</h1>
+          <h2>REQUEST A QUOTE</h2>
+          <p>Please provide some information about yourself and the service you would like to be done.</p>
+          <p>We are available anytime, 24/7!</p>
+        </div>
+
+        <div class="form-container">
+          <form action="https://api.web3forms.com/submit" method="POST">
+        
+                <input type="hidden" name="access_key" value="9c786cc6-d274-4461-bcd8-1404eca15cd5">
+                <input type="hidden" name="from_name" value="Two Dudes, One Couch">
+                <input type="checkbox" name="botcheck" class="hidden" style="display: none;">
+                <input type="hidden" name="subject" value="New Form Was Submitted From Your Website">
+        
+                <div class="name">
+                  <div class="firstName">
+                    <p>First Name <span>(required)</span></p>
+                    <input type="text" name="First Name" id="firstName" required />
+                  </div>
+                  <div class="lastName">
+                    <p>Last Name <span>(required)</span></p>
+                    <input type="text" name="Last Name" id="lastName" required />
+                  </div>
+                </div>
+                <div class="info-container">
+                  <div class="email">
+                    <p>Email <span>(required)</span></p>
+                    <input type="email" name="Email" id="email" required />
+                  </div>
+                  <div class="number">
+                    <p>Phone Number <span>(required)</span></p>
+                    <input type="text" name="Phone Number" id="number" required />
+                  </div>
+                  <div class="contactMethod">
+                    <p>Preferred Method of Contact <span>(required)</span></p>
+                    <input type="text" name="Preferred Method of Contact" id="contactMethod" required />
+                  </div>
+                  <div class="service">
+                    <p>Service <span>(required)</span></p>
+                    <input type="text" name="service" list="serviceList" placeholder="Select A Service" required>
+                    <datalist id="serviceList">
+                      <option value="Full House Move">  
+                      <option value="Interstate Move">
+                      <option value="Internal Move">
+                      <option value="Dump Runs">
+                      <option value="Logistics/Labor">
+                      <option value="Other">
+                    </datalist>
+                  </div>
+                  <div class="moveDate">
+                    <div class="moveFrom">
+                      <p>Moving From <span>(required)</span></p>
+                      <input type="text" name="Moving From" id="moveFrom" required />
+                    </div>
+                    <div class="moveTo">
+                      <p>Moving To <span>(required)</span></p>
+                      <input type="text" name="Moving To" id="moveTo" required />
+                    </div>
+                  </div>
+                  <div class="moveDates">
+                    <p>Moving Date(s) <span>(required)</span></p>
+                    <input type="text" name="Moving Date(s)" id="moveDate" required />
+                  </div>
+                  <div class="message">
+                    <p>Message <span>(required)</span></p>
+                    <textarea name="Message" required></textarea>
+                  </div>
+                </div>
+                <div class="submit-btn">
+                  <input type="submit" value="Submit" id="submit-button" />
+                  <p>
+                    (After submitting your qoute, we will review your request and email
+                    you back as soon as possible.)
+                  </p>
+                </div>
+              </f>
+           </div>
+        </div>
+      </main>
+
+      <footer>
+        <div class="footer-container">
+          <div class="footer-logo">
+            <a href="index.html"><img src="pics/logo.png" alt="DHB Logo"></a>
+          </div>
+          <div class="footer-contact">
+            <h1>Contact Us:</h1>
+            <a id="footer-email" href="mailto:drakehomebuilders@gmail.com"
+              ><i class="fa-solid fa-envelope fa-sm"></i> <span class="footer-email">twodudesonecouch1@gmail.com</span></a
+            >
+            <a href="tel:9053796213" id="footer-number"><i class="fa-solid fa-phone fa-sm"></i> <span class="phone-number">+1 (226) 934 3414</span></a>
+          </div>
+          <div class="footer-social">
+            <h1>Follow Us:</h1>
+            <a
+              href="https://www.instagram.com/twodudesonecouch/"
+              target="_blank"
+              ><i id="insta-icon" class="fa-brands fa-instagram fa-lg"></i> <span class="ig-user">twodudesonecouch</span></a
+            >
+            <!-- <a
+            href="https://www.facebook.com/drakehomebuilders/"
+            target="_blank"
+            ><i id="insta-icon" class="fa-brands fa-facebook-f fa-lg"></i> <span class="ig-user">drakehomebuildersinc</span></a
+          > -->
+          </div>
+          <div class="footer-btn">
+            <a href="index.html">GO HOME</a>
+          </div>
+        </div>
+        <div class="footer-rights">
+          <div class="rights-container">
+            <p>Copyright &#169; 2024 Two Dudes, One Couch Inc - All Rights Reserved.</p>
+          </div>
+          <div class="self-promo">
+            <p>Website by: <span id="self-promo"><a href="https://yeahzweb.com/" target="_blank">Josh Turvey</a></span></p>
+          </div>
+        </div>
+      </footer>
+
+      <script src="https://kit.fontawesome.com/6826c16e79.js" crossorigin="anonymous"></script>
+
+      <script src="app.js"></script>
+
+      <script>
+        const toggleBtn = document.querySelector(".toggle_btn");
+        const toggleBtnIcon = document.querySelector(".toggle_btn i");
+        const dropDownMenu = document.querySelector(".dropdown_menu");
+  
+        toggleBtn.onclick = function () {
+          dropDownMenu.classList.toggle("open");
+          const isOpen = dropDownMenu.classList.contains("open");
+  
+          toggleBtnIcon.classList = isOpen
+            ? "fa-solid fa-xmark"
+            : "fa-solid fa-bars";
+        };
+      </script>
+  </body>
+</html>

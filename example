@@ -1,0 +1,240 @@
+<div class="main-whyus">
+  <div class="whyus-services">
+    <h2 class="faq-title1">WE OFFER THE BEST SERVICES</h2>
+
+    <div class="faq">
+      <div class="question">
+        <h3>Competitive Prices</h3>
+
+        <svg width="15" height="10" viewBox="0 0 42 25">
+          <path
+            d="M3 3L21 21L39 3"
+            stroke="white"
+            stroke-width="7"
+            stroke-linecap="round"
+          />
+        </svg>
+      </div>
+      <div class="answer">
+        <p>
+          Lorem ipsum dolor sit amet, consectetur adipisicing elit. Harum
+          distinctio ad nam, non neque nemo atque consequuntur aliquid quisquam
+          eos enim quod accusantium molestias, doloremque aspernatur alias?
+          Doloremque, placeat non!
+        </p>
+      </div>
+    </div>
+
+    <div class="faq">
+      <div class="question">
+        <h3>Large Selection Of Services</h3>
+
+        <svg width="15" height="10" viewBox="0 0 42 25">
+          <path
+            d="M3 3L21 21L39 3"
+            stroke="white"
+            stroke-width="7"
+            stroke-linecap="round"
+          />
+        </svg>
+      </div>
+      <div class="answer">
+        <p>
+          Lorem ipsum dolor sit amet, consectetur adipisicing elit. Harum
+          distinctio ad nam, non neque nemo atque consequuntur aliquid quisquam
+          eos enim quod accusantium molestias, doloremque aspernatur alias?
+          Doloremque, placeat non!
+        </p>
+      </div>
+    </div>
+
+    <div class="faq">
+      <div class="question">
+        <h3>Reliable</h3>
+
+        <svg width="15" height="10" viewBox="0 0 42 25">
+          <path
+            d="M3 3L21 21L39 3"
+            stroke="white"
+            stroke-width="7"
+            stroke-linecap="round"
+          />
+        </svg>
+      </div>
+      <div class="answer">
+        <p>
+          Lorem ipsum dolor sit amet, consectetur adipisicing elit. Harum
+          distinctio ad nam, non neque nemo atque consequuntur aliquid quisquam
+          eos enim quod accusantium molestias, doloremque aspernatur alias?
+          Doloremque, placeat non!
+        </p>
+      </div>
+    </div>
+
+    <div class="faq">
+      <div class="question">
+        <h3>Can Move Anywhere In Canada</h3>
+
+        <svg width="15" height="10" viewBox="0 0 42 25">
+          <path
+            d="M3 3L21 21L39 3"
+            stroke="white"
+            stroke-width="7"
+            stroke-linecap="round"
+          />
+        </svg>
+      </div>
+      <div class="answer">
+        <p>
+          Lorem ipsum dolor sit amet, consectetur adipisicing elit. Harum
+          distinctio ad nam, non neque nemo atque consequuntur aliquid quisquam
+          eos enim quod accusantium molestias, doloremque aspernatur alias?
+          Doloremque, placeat non!
+        </p>
+      </div>
+    </div>
+
+    <div class="faq">
+      <div class="question">
+        <h3>No Hidden Fees</h3>
+
+        <svg width="15" height="10" viewBox="0 0 42 25">
+          <path
+            d="M3 3L21 21L39 3"
+            stroke="white"
+            stroke-width="7"
+            stroke-linecap="round"
+          />
+        </svg>
+      </div>
+      <div class="answer">
+        <p>
+          Lorem ipsum dolor sit amet, consectetur adipisicing elit. Harum
+          distinctio ad nam, non neque nemo atque consequuntur aliquid quisquam
+          eos enim quod accusantium molestias, doloremque aspernatur alias?
+          Doloremque, placeat non!
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <div class="whyus-ethos">
+    <h2 class="faq-title2">EMPLOYEE ETHOS</h2>
+
+    <div class="faq">
+      <div class="question">
+        <h3>Customer Service</h3>
+
+        <svg width="15" height="10" viewBox="0 0 42 25">
+          <path
+            d="M3 3L21 21L39 3"
+            stroke="white"
+            stroke-width="7"
+            stroke-linecap="round"
+          />
+        </svg>
+      </div>
+      <div class="answer">
+        <p>
+          Ensure trust and transparency. Moving can be stressful, our workers
+          are paid to ensure that the customer receives maximum customer service
+          throughout their move.
+        </p>
+      </div>
+    </div>
+
+    <div class="faq">
+      <div class="question">
+        <h3>Developing their skills as movers</h3>
+
+        <svg width="15" height="10" viewBox="0 0 42 25">
+          <path
+            d="M3 3L21 21L39 3"
+            stroke="white"
+            stroke-width="7"
+            stroke-linecap="round"
+          />
+        </svg>
+      </div>
+      <div class="answer">
+        <p>
+          Our workers are taught to become experts in the art of safely moving
+          heavy objects. We ensure that they do this in a safe manner, which
+          protects the customer's goods. Packing trucks and navigating tight
+          corners can be a difficult feat for most people... thankfully we make
+          this look easy!
+        </p>
+      </div>
+    </div>
+
+    <div class="faq">
+      <div class="question">
+        <h3>Moving Blankets, Plastic Wrap, Dollys, Etc!</h3>
+
+        <svg width="15" height="10" viewBox="0 0 42 25">
+          <path
+            d="M3 3L21 21L39 3"
+            stroke="white"
+            stroke-width="7"
+            stroke-linecap="round"
+          />
+        </svg>
+      </div>
+      <div class="answer">
+        <p>
+          All workers involved with a move must contribute to a fun and positive
+          team environment. Not only will we work Efficiently, Quickly, and
+          Safely... But with each move we have fun helping you transition to
+          your new home!
+        </p>
+      </div>
+    </div>
+
+    <div class="faq">
+      <div class="question">
+        <h3>Saftey Is Our #1 Priority</h3>
+
+        <svg width="15" height="10" viewBox="0 0 42 25">
+          <path
+            d="M3 3L21 21L39 3"
+            stroke="white"
+            stroke-width="7"
+            stroke-linecap="round"
+          />
+        </svg>
+      </div>
+      <div class="answer">
+        <p>
+          The worker ensures security of items being moved as well as safety.
+          Walls being scratched or items being damaged is unacceptable... We
+          will ensure this does not happen by having a highly disciplined staff
+          and leadership, combined with the resources necessary to properly move
+          Equipment. I.E.
+        </p>
+      </div>
+    </div>
+
+    <div class="faq">
+      <div class="question">
+        <h3>A Brutal Work Ethic</h3>
+
+        <svg width="15" height="10" viewBox="0 0 42 25">
+          <path
+            d="M3 3L21 21L39 3"
+            stroke="white"
+            stroke-width="7"
+            stroke-linecap="round"
+          />
+        </svg>
+      </div>
+      <div class="answer">
+        <p>
+          Our workers must move efficiently and work as a team to ensure that
+          the customer is getting the most bang for their buck. We can guarantee
+          and are proud of the fact that we will be breaking a sweat to ensure
+          your furniture gets moved as quickly and safely as possible.
+        </p>
+      </div>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,457 @@
+html, body {
+    background-color: #FAFAFA;
+    overflow-x: hidden;
+}
+
+.header {
+    padding-top: 40px;
+    padding-bottom: 40px;
+    margin-top: 5.5rem;
+}
+
+.header h1 {
+    color: #323232;
+    font-weight: 800;
+    font-size: 42px;
+    text-align: center;
+}
+
+.about-container {
+    margin-top: 2rem;
+}
+
+.wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background: #fafafa;
+}
+
+.card-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    width: 1000px;
+    margin-top: 30px;
+}
+
+.card {
+    min-height: 220px;
+    width: 300px;
+    padding: 30px;
+    border-radius: 5px;
+    display: flex;
+    text-align: center;
+    align-items: center;
+    flex-direction: column;
+    background: #fff;
+    margin: 10px 4px;
+    box-shadow: 0px 15px 25px rgba(0,0,0,0.2);
+    transition: .3s;
+}
+
+.card p {
+    color: #FF0000;
+    font-weight: 800;
+    font-size: 22px;
+}
+
+.card i {
+    color: #FF0000;
+    margin-top: 1.5rem;
+    padding: 30px 15px 30px 15px;
+    border-radius: 100%;
+    background-color: #1b1b1b;
+}
+
+#award {
+    color: #FF0000;
+    margin-top: 1.5rem;
+    padding: 32px 20px 32px 20px;
+    border-radius: 100%;
+    background-color: #1b1b1b;
+}
+
+#safety {
+    color: #FF0000;
+    margin-top: 1.5rem;
+    padding: 34px 17px 34px 17px;
+    border-radius: 100%;
+    background-color: #1b1b1b; 
+}
+
+.card:hover i,
+.card:hover #award,
+.card:hover #safety,
+.card:hover p {
+    color: #fff;
+    transition: height 0.5s;
+    -webkit-transition: height 0.5s;
+    position: relative;
+    overflow: hidden;
+    margin: 5px 1% 5px 1%;
+}
+
+.card:hover h2 {
+    font-weight: 800;
+}
+
+.card:hover {
+    background: linear-gradient(45deg,
+    rgba(255,28,8,0.7) 0%,
+    rgba(255,0,82,0.7) 100%);
+}
+
+@media(max-width: 1100px) {
+    .wrapper {
+        padding: 25px;
+    }
+    .card-container {
+        flex-direction: column;
+        width: 100%;
+    }
+    .card {
+        min-width: 300px;
+        margin: 10px auto;
+    }
+}
+
+.longdistance-wrapper {
+    margin-top: 5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background: #323232;
+}
+
+.about-longdistance {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    width: 900px;
+    margin-top: 30px;
+}
+
+.longdistance-sect, .longdistance-img {
+    min-height: 220px;
+    width: 300px;
+    padding: 30px;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    margin: 10px 4px;
+}
+
+@media (min-width: 1101px) {
+    .about-container p {
+        font-size: 20px;
+        width: 1200px;
+        text-align: center;
+        margin: 0 auto;
+        font-weight: 500;
+        margin-top: 1rem;
+    }
+
+    .about-container h2 {
+        text-align: center;
+        font-size: 42px;
+        color: #323232;
+        font-weight: 800;
+    }
+
+    .about-longdistance h2 {
+        width: 500px;
+        font-size: 42px;
+        color: #FF0000;
+        font-weight: 800;
+    }
+
+    .about-longdistance ul {
+        list-style: none;
+        margin-left: -12rem;
+    }
+
+    .longdistance-sect {
+        justify-content: center;
+    }
+    
+    .longdistance-img img {
+        width: 450px;
+    }
+    
+    .about-longdistance li {
+        font-size: 18px;
+        font-weight: 600;
+        color: #fff;
+    }
+
+    .photo-gallery-title h2 {
+        color: #FF0000;
+        font-weight: 800;
+        font-size: 42px;
+        width: 800px;
+        text-align: center;
+        margin: 0 auto;
+    }
+
+    .allans-quote p {
+        color: #fff;
+        font-weight: 600;
+        font-size: 18px;
+        width: 820px;
+        text-align: center;
+        margin: 0 auto;
+        padding-bottom: 2rem;
+        font-style: italic;
+    }
+}
+
+@media(max-width: 1100px) {
+    .about-container p {
+        font-size: 20px;
+        width: 350px;
+        text-align: center;
+        margin: 0 auto;
+        font-weight: 500;
+        margin-top: 1rem;
+    }
+
+    .about-container h2 {
+        text-align: center;
+        font-size: 36px;
+        color: #323232;
+        font-weight: 800;
+    }
+
+    .longdistance-wrapper {
+        padding: 25px;
+    }
+    .about-longdistance {
+        flex-direction: column;
+        width: 100%;
+    }
+    .longdistance-sect, .longdistance-img {
+        min-width: 405px;
+        margin: 10px auto;
+    }
+
+    .about-longdistance ul {
+        list-style: none;
+        margin-left: -2.5rem;
+    }
+
+    .longdistance-sect {
+        justify-content: center;
+    }
+    
+    .longdistance-img img {
+        width: 300px;
+    }
+    
+    .about-longdistance li {
+        font-size: 18px;
+        font-weight: 600;
+    }
+
+    .photo-gallery-title h2 {
+        color: #FF0000;
+        font-weight: 800;
+        font-size: 32px;
+        width: 100%;
+        text-align: center;
+        margin: 0 auto;
+        padding-bottom: 1rem;
+    }
+
+    .allans-quote p {
+        color: #fff;
+        font-weight: 600;
+        font-size: 18px;
+        width: 360px;
+        text-align: center;
+        margin: 0 auto;
+        padding-top: 1rem;
+        padding-bottom: 1rem;
+        font-style: italic;
+    }
+
+    .about-longdistance li {
+        font-size: 18px;
+        font-weight: 600;
+        color: #fff;
+    }
+
+    .about-longdistance h2 {
+        width: 350px;
+        font-size: 32px;
+        color: #FF0000;
+        font-weight: 800;
+        margin-bottom: 1rem;
+    }
+}
+
+.about-longdistance span {
+    color: #FF0000;
+    margin-right: 3px;
+}
+
+.photo-gallery {
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    min-height: 50vh;
+    background-color: #323232;
+}
+
+.photo-container {
+    max-width: 1000px;
+    width: 95%;
+}
+
+.slider-wrapper {
+    position: relative;
+}
+
+.slider-wrapper .slide-button {
+    position: absolute;
+    top: 50%;
+    height: 50px;
+    width: 50px;
+    color: #fff;
+    border: none;
+    outline: none;
+    background-color: #000;
+    font-size: 2.2rem;
+    cursor: pointer;
+    border-radius: 50%;
+    transform: translateY(-50%);
+}
+
+.slider-wrapper .slide-button:hover {
+    background: #444;
+}
+
+.slider-wrapper .slide-button#prev-slide {
+    left: -20px;
+}
+
+.slider-wrapper .slide-button#next-slide {
+    right: -20px;
+}
+
+.slider-wrapper .image-list {
+    display: grid;
+    gap: 18px;
+    font-size: 0;
+    margin-bottom: 30px;
+    overflow-x: auto;
+    scrollbar-width: none;
+    grid-template-columns: repeat(10, 1fr);
+}
+
+.slider-wrapper .image-list::-webkit-scrollbar {
+    display: none;
+}
+
+.slider-wrapper .image-list .image-item {
+    width: 325px;
+    height: 400px;
+    object-fit: cover;
+}
+
+@media (max-width: 1023px) {
+    .slider-wrapper .slide-button {
+        display: none;
+    }
+
+    .slider-wrapper .image-list {
+        gap: 10px;
+        margin-bottom: 15px;
+    }
+
+    .slider-wrapper .image-list .image-item {
+        width: 280px;
+        height: 380px;
+    }
+}
+
+.photo-gallery-title {
+    background-color: #323232;
+}
+
+.allans-quote {
+    background-color: #323232;
+}
+
+.insta-container h2 {
+    color: #323232;
+    font-weight: 800;
+    font-size: 42px;
+    text-align: center;
+    margin-top: 1rem;
+}
+
+.insta-container p, .insta-container a {
+    text-align: center;
+    font-size: 32px;
+    color: #FF0000;
+}
+
+.gallery-container {
+    max-width: 1224px;
+    width: 90%;
+    margin: auto;
+    padding: 40px 0;
+}
+
+.pic-gallery {
+    display: flex;
+    gap: 20px;
+}
+
+.column {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.photo img {
+    width: 100%;
+    height: 100%;
+    border-radius: 5px;
+    object-fit: cover;
+}
+
+@media (max-width: 768px) {
+    .pic-gallery {
+        flex-direction: column;
+    }
+}
+
+.vid-container {
+    display: flex;
+    margin: 0 auto;
+    justify-content: center;
+    background-color: #323232;
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+}
+
+.vid-container video {
+    width: 500px;
+    height: 300px;
+}
+
+@media(max-width: 1100px) {
+    .vid-container {
+        flex-direction: column;
+        width: 100%;
+    }
+    .vid-card {
+        min-width: 300px;
+        margin: 10px auto;
+    }
+}
